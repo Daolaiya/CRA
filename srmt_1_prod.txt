@@ -1,0 +1,82 @@
+prod_kg01_bronze_srmt1_gluedb completed.
+
++-----------------+--------------+
+| table_name      |        count |
++-----------------+--------------+
+| tcdocva         |  196,300,590 |
+| tcdocvn         |   58,271,772 |
+| tcdocvd         |   49,155,323 |
+| tcdocvt         |   41,983,179 |
+| tcdocv          |   13,761,687 |
+| tevnt           |   13,214,947 |
+| tevntst         |   13,214,947 |
+| tcdocev         |    7,538,838 |
+| tcdocc          |    4,712,938 |
+| tcdoc           |    4,587,229 |
+| tcdocs          |    4,587,229 |
+| tcdprcm         |    3,329,024 |
+| tcdoclk         |    3,007,308 |
+| tcdoccs         |    2,504,392 |
+| tcpdoc          |    1,448,672 |
+| tetrnmp         |    1,004,592 |
+| tcdocvi         |      952,740 |
+| tetrnm          |      888,551 |
+| tcltdac         |      755,416 |
+| tcedoc          |      443,767 |
+| tetrnmd         |      426,882 |
+| tetrnmo         |      336,653 |
+| tgertk          |      249,132 |
+| tcltlck         |      243,232 |
+| trlcdoc         |      196,760 |
+| tgerrd          |      124,567 |
+| tdocbox         |      114,720 |
+| tgdsst          |       36,517 |
+| tgirds          |       36,517 |
+| tgdxml          |       36,513 |
+| tcdocap         |        4,812 |
+| tcdprci         |        2,697 |
+| tapplds         |        2,279 |
+| tfieco          |        2,219 |
+| tapplcs         |        1,847 |
+| tfcda           |          856 |
+| tetgir          |          829 |
+| tgird           |          829 |
+| tfcdt           |          673 |
+| tdprcsm         |          589 |
+| tfcdn           |          442 |
+| tcintrc         |          357 |
+| tfcdd           |          276 |
+| tgirdsc         |          180 |
+| tcdsa           |          124 |
+| tnewsap         |           72 |
+| tdcstkr         |           37 |
+| tdtyrel         |           33 |
+| tiectry         |           33 |
+| trule           |           32 |
+| tdty            |           29 |
+| tdocstk         |           28 |
+| trset           |           12 |
+| tctlfl          |           10 |
+| tnews           |            8 |
+| tcltprn         |            4 |
+| tincdnt         |            4 |
+| tincrul         |            4 |
++-----------------+--------------+
+
+Skipped tables:
+  - tgirded (skipped_zero_load)
+  - tgirdes (skipped_zero_load)
+  - tgiresp (skipped_zero_load)
+  - tgirimd (skipped_zero_load)
+  - tgirmdc (skipped_zero_load)
+  - tgirfld (skipped_zero_load)
+  - tgirdsf (skipped_zero_load)
+  - tgirmds (skipped_zero_load)
+  - tgirmse (skipped_zero_load)
+  - tgirmst (skipped_zero_load)
+  - tgirmh (skipped_zero_load)
+  - tgirmtx (skipped_zero_load)
+  - tgirmfv (skipped_zero_load)
+  - tgirmtk (skipped_zero_load)
+  - tgirmsf (skipped_zero_load)
+  - tgirxml (skipped_zero_load)
