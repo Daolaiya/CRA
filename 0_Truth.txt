@@ -3,7 +3,12 @@ ahmt_V4_1.py
 srmt_V2_1.py
 srmt_V3_3.py
 
-CLEAN
-ahmt_V4.py
+FEWER COMMENTS
+ahmt_V4_2.py
 srmt_V2_2.py
 srmt_V3_4.py
+
+DELETE
+ahmt_V3.py
+srmt_V3_1.py
+srmt_V3_2.py
