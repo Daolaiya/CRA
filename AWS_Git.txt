@@ -1,0 +1,15 @@
+# Generic commit with date-time
+git add .; git commit -m "Commit made at $(date '+%-I:%M%p on %Y-%m-%d')"
+
+# Generic commit with example reason
+git add .; git commit -m "Modifying lakeformation-cfn.yaml to match with most current template repo version"
+
+# Generic commit with example reason
+git add .
+git commit -m "Commit made to change X in X.yaml"
+
+# Generic commit between development and main branches
+git push origin development
+git switch main
+git merge development
+git push origin main

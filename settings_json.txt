@@ -1,0 +1,38 @@
+###########################################################
+# Original
+###########################################################
+{
+    "workbench.startupEditor":  "none",
+    "workbench.enableExperiments":  false,
+    "chat.agent.enabled":  false,
+    "chat.extensionTools.enabled":  false,
+    "chat.disableAIFeatures":  true,
+    "extensions.autoCheckUpdates":  false,
+    "extensions.autoUpdate":  false,
+    "update.enableWindowsBackgroundUpdates":  false,
+    "update.mode":  "none",
+    "telemetry.feedback.enabled":  false,
+    "telemetry.telemetryLevel": "off",
+    "aws.cloudformation.telemetry.enabled": false,
+    "aws.telemetry": false,
+    "remote.SSH.remotePlatform": {
+        "development.az.cldsvcs.net": "linux"
+    },
+    "[plaintext]": {
+        "editor.unicodeHighlight.ambiguousCharacters": false,
+        "editor.unicodeHighlight.invisibleCharacters": false
+    }
+}
+
+###########################################################
+# Changed to turn off autosuggestions in plain text files
+###########################################################
+"[plaintext]": {
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "editor.unicodeHighlight.invisibleCharacters": false,
+
+    "editor.quickSuggestions": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.inlineSuggest.enabled": false
+}
