@@ -1,0 +1,68 @@
+test_kg01_bronze_srmt2_gluedb completed.
+
++-----------------+--------------+
+| table_name      |        count |
++-----------------+--------------+
+| tcdocva         |      250,978 |
+| tcdocvt         |      175,358 |
+| tcdocvn         |      115,207 |
+| tevnt           |       91,348 |
+| tevntst         |       91,348 |
+| tcdocvd         |       65,864 |
+| tcdocv          |       58,659 |
+| tetrnmp         |       54,651 |
+| tcdocev         |       54,533 |
+| tcdprcm         |       49,893 |
+| tetrnmd         |       31,210 |
+| tgertk          |       22,406 |
+| tetrnm          |       21,282 |
+| tcdoc           |       19,553 |
+| tcdocs          |       19,553 |
+| tcdoccs         |       17,436 |
+| tcdocc          |       17,436 |
+| tetrnmo         |       15,444 |
+| tcpdoc          |       11,977 |
+| tgerrd          |       11,203 |
+| tcltdac         |       10,098 |
+| tcdoclk         |        9,192 |
+| tcdocvi         |        4,652 |
+| tgdsst          |        4,465 |
+| tgdxml          |        4,359 |
+| tcedoc          |        3,417 |
+| tcltlck         |        3,268 |
+| tfieco          |        2,126 |
+| tgird           |        1,446 |
+| tetgir          |        1,412 |
+| tcdsa           |          894 |
+| tdocstk         |          831 |
+| tfcda           |          813 |
+| tfcdt           |          656 |
+| tdprcsm         |          554 |
+| tfcdn           |          416 |
+| tfcdd           |          250 |
+| tnewsap         |          233 |
+| tgirdsc         |          230 |
+| tcdocap         |          148 |
+| tapplds         |           93 |
+| tcdprci         |           79 |
+| tnews           |           53 |
+| tdcstkr         |           39 |
+| tcltprn         |           37 |
+| tcintrc         |           33 |
+| tdtyrel         |           29 |
+| tdty            |           28 |
+| tctlfl          |            8 |
+| tiectry         |            8 |
+| tincdnt         |            3 |
+| tapplcs         |            2 |
++-----------------+--------------+
+
+Skipped tables:
+  - tincrul (skipped_zero_load)
+  - trlcdoc (skipped_missing_target)
+  - trset (skipped_missing_target)
+  - trule (skipped_missing_target)
+
+Failed tables:
+  - tdocbox ([INCOMPATIBLE_DATA_FOR_TABLE.CANNOT_FIND_DATA] Cannot write incompatible data for the table `spark_catalog`.`test_kg01_bronze_srmt2_gluedb`.`tdocbox`: Cannot find data for the output column `doc_mty_cd`.)
+  - tgirds ([INCOMPATIBLE_DATA_FOR_TABLE.CANNOT_FIND_DATA] Cannot write incompatible data for the table `spark_catalog`.`test_kg01_bronze_srmt2_gluedb`.`tgirds`: Cannot find data for the output column `globeir_sect_datyp_cd`.)
